@@ -1954,6 +1954,11 @@
         "date": "2026-12-08",
         "count": 1,
         "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-12-09",
+        "count": 0,
+        "level": "NONE"
       }
     ]
   ],
@@ -1961,12 +1966,12 @@
     {
       "name": "Jupyter Notebook",
       "color": "#DA5B0B",
-      "percentage": 56
+      "percentage": 55.7
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "percentage": 16.7
+      "percentage": 17
     },
     {
       "name": "Java",
@@ -1976,8 +1981,8 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "percentage": 6.9
+      "percentage": 6.8
     }
   ],
-  "generatedAt": "2026-12-08T18:31:20.842Z"
+  "generatedAt": "2026-12-09T11:27:12.140Z"
 }
