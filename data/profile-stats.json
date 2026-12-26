@@ -1969,6 +1969,11 @@
         "date": "2026-12-25",
         "count": 7,
         "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-12-26",
+        "count": 0,
+        "level": "NONE"
       }
     ]
   ],
@@ -1994,5 +1999,5 @@
       "percentage": 13.3
     }
   ],
-  "generatedAt": "2026-12-25T22:57:56.045Z"
+  "generatedAt": "2026-12-26T05:56:05.152Z"
 }
