@@ -1,18 +1,18 @@
 {
   "username": "devangc006",
-  "repositories": 9,
+  "repositories": 11,
   "followers": 4,
   "following": 4,
-  "contributions": 122,
+  "contributions": 146,
   "contributionTypes": {
-    "commits": 108,
+    "commits": 122,
     "issues": 2,
-    "pullRequests": 3,
+    "pullRequests": 11,
     "reviews": 0
   },
   "averages": {
-    "perDay": 0.33,
-    "perWeek": 2.35
+    "perDay": 0.4,
+    "perWeek": 2.81
   },
   "weeks": [
     [
@@ -752,7 +752,7 @@
       {
         "date": "2026-05-16",
         "count": 7,
-        "level": "THIRD_QUARTILE"
+        "level": "SECOND_QUARTILE"
       }
     ],
     [
@@ -1297,7 +1297,7 @@
       {
         "date": "2026-08-27",
         "count": 12,
-        "level": "FOURTH_QUARTILE"
+        "level": "SECOND_QUARTILE"
       },
       {
         "date": "2026-08-28",
@@ -1551,7 +1551,7 @@
       {
         "date": "2026-10-14",
         "count": 6,
-        "level": "SECOND_QUARTILE"
+        "level": "FIRST_QUARTILE"
       },
       {
         "date": "2026-10-15",
@@ -1640,19 +1640,19 @@
       {
         "date": "2026-10-31",
         "count": 9,
-        "level": "THIRD_QUARTILE"
+        "level": "SECOND_QUARTILE"
       }
     ],
     [
       {
         "date": "2026-11-01",
         "count": 5,
-        "level": "SECOND_QUARTILE"
+        "level": "FIRST_QUARTILE"
       },
       {
         "date": "2026-11-02",
         "count": 4,
-        "level": "SECOND_QUARTILE"
+        "level": "FIRST_QUARTILE"
       },
       {
         "date": "2026-11-03",
@@ -1773,12 +1773,12 @@
       {
         "date": "2026-11-25",
         "count": 4,
-        "level": "SECOND_QUARTILE"
+        "level": "FIRST_QUARTILE"
       },
       {
         "date": "2026-11-26",
         "count": 11,
-        "level": "FOURTH_QUARTILE"
+        "level": "SECOND_QUARTILE"
       },
       {
         "date": "2026-11-27",
@@ -1832,7 +1832,7 @@
       {
         "date": "2026-12-06",
         "count": 4,
-        "level": "SECOND_QUARTILE"
+        "level": "FIRST_QUARTILE"
       },
       {
         "date": "2026-12-07",
@@ -1931,7 +1931,7 @@
       {
         "date": "2026-12-25",
         "count": 7,
-        "level": "THIRD_QUARTILE"
+        "level": "SECOND_QUARTILE"
       },
       {
         "date": "2026-12-26",
@@ -1967,8 +1967,8 @@
       },
       {
         "date": "2027-01-01",
-        "count": 0,
-        "level": "NONE"
+        "count": 24,
+        "level": "FOURTH_QUARTILE"
       }
     ]
   ],
@@ -1976,23 +1976,23 @@
     {
       "name": "Jupyter Notebook",
       "color": "#DA5B0B",
-      "percentage": 37.4
-    },
-    {
-      "name": "Dart",
-      "color": "#00B4AB",
-      "percentage": 15.7
+      "percentage": 33.2
     },
     {
       "name": "Python",
       "color": "#3572A5",
+      "percentage": 15.7
+    },
+    {
+      "name": "Dart",
+      "color": "#00B4AB",
       "percentage": 13.9
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "percentage": 13.3
+      "percentage": 12.5
     }
   ],
-  "generatedAt": "2027-01-01T06:58:06.832Z"
+  "generatedAt": "2027-01-01T19:54:00.537Z"
 }
