@@ -1969,6 +1969,11 @@
         "date": "2027-01-01",
         "count": 24,
         "level": "FOURTH_QUARTILE"
+      },
+      {
+        "date": "2027-01-02",
+        "count": 0,
+        "level": "NONE"
       }
     ]
   ],
@@ -1994,5 +1999,5 @@
       "percentage": 12.5
     }
   ],
-  "generatedAt": "2027-01-01T19:54:00.537Z"
+  "generatedAt": "2027-01-02T06:23:19.174Z"
 }
